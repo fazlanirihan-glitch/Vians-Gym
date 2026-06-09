@@ -1,0 +1,2449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="VIAN-24 GYMNATION — Dapoli's elite fitness destination. Premium gym with certified trainers, personalized programs, and 1000+ successful transformations. Transform your body today.">
+<meta name="keywords" content="gym dapoli, fitness dapoli, VIAN 24, gymnation, weight loss dapoli, personal training maharashtra, best gym dapoli">
+<title>VIAN-24 GYMNATION — Dapoli's Elite Fitness Destination</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+
+/* ═══════════════════════════════════════
+   RESET & CUSTOM PROPERTIES
+   ═══════════════════════════════════════ */
+
+:root {
+  --bg: #0A0A0A;
+  --surface: #141414;
+  --card: #1A1A1A;
+  --text: #E8E4DF;
+  --text-secondary: #A0A0A0;
+  --accent: #5A7A52;
+  --accent-light: #8B9A7E;
+  --accent-glow: rgba(90,122,82,0.15);
+  --border: rgba(255,255,255,0.08);
+  --border-hover: rgba(255,255,255,0.15);
+  --white: #ffffff;
+  --max-w: 1280px;
+  --nav-h: 72px;
+  --radius: 12px;
+  --radius-sm: 8px;
+  --radius-lg: 20px;
+  --transition: 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  overflow-x: hidden;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+img { max-width: 100%; display: block; }
+a { text-decoration: none; color: inherit; }
+button { border: none; background: none; cursor: pointer; font-family: inherit; }
+ul, ol { list-style: none; }
+
+/* ═══════════════════════════════════════
+   TYPOGRAPHY
+   ═══════════════════════════════════════ */
+
+h1, h2, h3, h4 {
+  font-family: 'Syne', sans-serif;
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--white);
+}
+
+.heading-xl { font-size: clamp(2.8rem, 6vw, 5.5rem); font-weight: 800; letter-spacing: -0.02em; }
+.heading-lg { font-size: clamp(2rem, 4vw, 3.2rem); font-weight: 700; letter-spacing: -0.01em; }
+.heading-md { font-size: clamp(1.4rem, 2.5vw, 2rem); font-weight: 700; }
+.heading-sm { font-size: clamp(1rem, 1.5vw, 1.25rem); font-weight: 600; }
+
+.section-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--accent-light);
+  margin-bottom: 20px;
+}
+.section-label::before {
+  content: '';
+  width: 32px;
+  height: 1px;
+  background: var(--accent);
+}
+
+.body-lg { font-size: 17px; line-height: 1.8; color: var(--text-secondary); }
+.body-md { font-size: 15px; line-height: 1.8; color: var(--text-secondary); }
+.body-sm { font-size: 13px; line-height: 1.7; color: var(--text-secondary); }
+
+/* ═══════════════════════════════════════
+   LAYOUT
+   ═══════════════════════════════════════ */
+
+.container {
+  width: 100%;
+  max-width: var(--max-w);
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+section {
+  padding: 120px 0;
+  position: relative;
+}
+
+@media (min-width: 768px) {
+  .container { padding: 0 48px; }
+  section { padding: 160px 0; }
+}
+
+/* ═══════════════════════════════════════
+   BUTTONS
+   ═══════════════════════════════════════ */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 16px 36px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  transition: var(--transition);
+  white-space: nowrap;
+}
+
+.btn-primary {
+  background: var(--accent);
+  color: var(--white);
+  border: 1px solid var(--accent);
+}
+.btn-primary:hover {
+  background: #6d8f64;
+  border-color: #6d8f64;
+  transform: translateY(-2px);
+  box-shadow: 0 12px 40px rgba(90,122,82,0.25);
+}
+
+.btn-ghost {
+  background: transparent;
+  color: var(--text);
+  border: 1px solid var(--border-hover);
+}
+.btn-ghost:hover {
+  border-color: var(--accent-light);
+  color: var(--white);
+  transform: translateY(-2px);
+}
+
+.btn-sm {
+  padding: 12px 24px;
+  font-size: 12px;
+}
+
+/* ═══════════════════════════════════════
+   LOADER
+   ═══════════════════════════════════════ */
+
+#loader {
+  position: fixed;
+  inset: 0;
+  background: #000;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  z-index: 10001;
+  transition: opacity 0.8s ease, visibility 0.8s ease;
+}
+#loader.hidden { opacity: 0; visibility: hidden; pointer-events: none; }
+
+.loader-brand {
+  font-family: 'Syne', sans-serif;
+  font-size: 24px;
+  font-weight: 800;
+  color: var(--white);
+  letter-spacing: 6px;
+  margin-bottom: 24px;
+}
+
+.loader-line {
+  width: 160px;
+  height: 1px;
+  background: rgba(255,255,255,0.1);
+  border-radius: 1px;
+  overflow: hidden;
+}
+.loader-line-fill {
+  height: 100%;
+  width: 0;
+  background: var(--accent-light);
+  animation: loaderFill 1.6s ease forwards;
+}
+@keyframes loaderFill { to { width: 100%; } }
+
+/* ═══════════════════════════════════════
+   NAVIGATION
+   ═══════════════════════════════════════ */
+
+.nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  height: var(--nav-h);
+  display: flex;
+  align-items: center;
+  padding: 0 48px;
+  transition: var(--transition);
+}
+.nav.scrolled {
+  background: rgba(10,10,10,0.9);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border-bottom: 1px solid var(--border);
+}
+
+.nav-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  max-width: var(--max-w);
+  margin: 0 auto;
+}
+
+.nav-logo {
+  font-family: 'Syne', sans-serif;
+  font-size: 18px;
+  font-weight: 800;
+  color: var(--white);
+  letter-spacing: 3px;
+}
+.nav-logo span { color: var(--accent-light); }
+
+.nav-links {
+  display: none;
+  align-items: center;
+  gap: 36px;
+}
+.nav-links a {
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+  transition: var(--transition);
+  position: relative;
+}
+.nav-links a::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0;
+  height: 1px;
+  background: var(--accent-light);
+  transition: width 0.3s ease;
+}
+.nav-links a:hover { color: var(--white); }
+.nav-links a:hover::after { width: 100%; }
+
+.nav-cta {
+  display: none;
+  padding: 10px 24px;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--white);
+  border: 1px solid var(--accent);
+  transition: var(--transition);
+}
+.nav-cta:hover {
+  background: var(--accent);
+  transform: translateY(-1px);
+}
+
+.nav-toggle {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  cursor: pointer;
+  padding: 4px;
+  z-index: 1002;
+}
+.nav-toggle span {
+  width: 24px;
+  height: 1.5px;
+  background: var(--white);
+  transition: var(--transition);
+  transform-origin: center;
+}
+.nav-toggle.active span:nth-child(1) { transform: rotate(45deg) translate(5px, 5px); }
+.nav-toggle.active span:nth-child(2) { opacity: 0; }
+.nav-toggle.active span:nth-child(3) { transform: rotate(-45deg) translate(5px, -5px); }
+
+/* Mobile Sidebar */
+.mobile-sidebar {
+  position: fixed;
+  top: 0;
+  right: -320px;
+  width: 320px;
+  max-width: 85vw;
+  height: 100vh;
+  background: var(--surface);
+  border-left: 1px solid var(--border);
+  z-index: 1001;
+  padding: 100px 40px 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  transition: right 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  overflow-y: auto;
+}
+.mobile-sidebar.open { right: 0; }
+.mobile-sidebar a {
+  display: block;
+  padding: 16px 0;
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--text-secondary);
+  letter-spacing: 1px;
+  border-bottom: 1px solid var(--border);
+  transition: var(--transition);
+}
+.mobile-sidebar a:hover { color: var(--white); padding-left: 8px; }
+.mobile-sidebar .sidebar-cta {
+  margin-top: 32px;
+  text-align: center;
+  padding: 14px;
+  border-radius: 6px;
+  background: var(--accent);
+  color: var(--white);
+  font-weight: 600;
+  font-size: 13px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  border-bottom: none;
+}
+.sidebar-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  z-index: 1000;
+  opacity: 0;
+  visibility: hidden;
+  transition: var(--transition);
+}
+.sidebar-overlay.active { opacity: 1; visibility: visible; }
+
+@media (min-width: 1024px) {
+  .nav-links { display: flex; }
+  .nav-cta { display: inline-flex; }
+  .nav-toggle { display: none; }
+}
+@media (max-width: 480px) {
+  .nav { padding: 0 20px; }
+}
+
+/* ═══════════════════════════════════════
+   HERO
+   ═══════════════════════════════════════ */
+
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding: 0;
+}
+
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse at 20% 50%, rgba(90,122,82,0.06) 0%, transparent 60%),
+    radial-gradient(ellipse at 80% 20%, rgba(90,122,82,0.04) 0%, transparent 50%),
+    radial-gradient(ellipse at 50% 100%, rgba(20,20,20,1) 0%, transparent 60%),
+    linear-gradient(180deg, #000 0%, var(--bg) 100%);
+}
+
+/* Grain texture overlay */
+.hero-bg::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  opacity: 0.35;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 512 512' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.7' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E");
+  background-size: 200px;
+  mix-blend-mode: overlay;
+  pointer-events: none;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  max-width: 900px;
+  padding: 120px 24px 80px;
+}
+
+.hero-eyebrow {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+  color: var(--accent-light);
+  margin-bottom: 28px;
+  opacity: 0;
+  animation: fadeUp 0.8s ease 1.8s forwards;
+}
+
+.hero h1 {
+  font-size: clamp(2.6rem, 6.5vw, 5.5rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.05;
+  margin-bottom: 16px;
+  opacity: 0;
+  animation: fadeUp 0.8s ease 2s forwards;
+}
+
+.hero-subheadline {
+  font-family: 'Syne', sans-serif;
+  font-size: clamp(1.1rem, 2.5vw, 1.8rem);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: var(--accent-light);
+  margin-bottom: 24px;
+  opacity: 0;
+  animation: fadeUp 0.8s ease 2.2s forwards;
+}
+
+.hero-sub {
+  font-size: clamp(15px, 2vw, 18px);
+  font-weight: 300;
+  color: var(--text-secondary);
+  line-height: 1.7;
+  max-width: 560px;
+  margin: 0 auto 48px;
+  opacity: 0;
+  animation: fadeUp 0.8s ease 2.4s forwards;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+  opacity: 0;
+  animation: fadeUp 0.8s ease 2.6s forwards;
+}
+
+/* Scroll indicator */
+.scroll-indicator {
+  position: absolute;
+  bottom: 40px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  opacity: 0;
+  animation: fadeUp 0.8s ease 3s forwards;
+}
+
+.scroll-line {
+  width: 1px;
+  height: 40px;
+  background: rgba(255,255,255,0.15);
+  position: relative;
+  overflow: hidden;
+}
+.scroll-line::after {
+  content: '';
+  position: absolute;
+  top: -100%;
+  left: 0;
+  width: 100%;
+  height: 50%;
+  background: var(--accent-light);
+  animation: scrollDown 2s ease-in-out infinite;
+}
+@keyframes scrollDown {
+  0% { top: -50%; }
+  100% { top: 120%; }
+}
+
+@media (max-width: 768px) {
+  .hero-content { padding: 120px 20px 60px; }
+  .scroll-indicator { display: none; }
+}
+
+/* ═══════════════════════════════════════
+   TRUST SECTION
+   ═══════════════════════════════════════ */
+
+.trust {
+  padding: 80px 0;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  background: var(--surface);
+}
+
+.trust-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0;
+}
+
+.trust-item {
+  text-align: center;
+  padding: 32px 16px;
+  position: relative;
+}
+.trust-item:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  top: 20%;
+  height: 60%;
+  width: 1px;
+  background: var(--border);
+}
+
+.trust-number {
+  font-family: 'Syne', sans-serif;
+  font-size: clamp(2rem, 3.5vw, 3rem);
+  font-weight: 800;
+  color: var(--white);
+  line-height: 1;
+  margin-bottom: 8px;
+}
+
+.trust-label {
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+}
+
+@media (max-width: 768px) {
+  .trust-grid { grid-template-columns: repeat(2, 1fr); }
+  .trust-item:nth-child(2)::after { display: none; }
+  .trust-item:nth-child(1), .trust-item:nth-child(2) { border-bottom: 1px solid var(--border); }
+}
+
+/* ═══════════════════════════════════════
+   ABOUT SECTION
+   ═══════════════════════════════════════ */
+
+.about { background: var(--bg); }
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.about-image-wrap {
+  position: relative;
+}
+
+.about-image-wrap::before {
+  content: '';
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  right: -20px;
+  bottom: -20px;
+  border: 1px solid var(--accent);
+  border-radius: var(--radius);
+  opacity: 0.3;
+  z-index: 0;
+}
+
+.about-image-wrap img {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+  border-radius: var(--radius);
+}
+
+.about-content .section-label { margin-bottom: 16px; }
+
+.about-content h2 { margin-bottom: 24px; }
+
+.about-content p { margin-bottom: 20px; max-width: 520px; }
+
+.about-cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-top: 36px;
+}
+
+.about-card {
+  padding: 24px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  transition: var(--transition);
+}
+.about-card:hover { border-color: var(--border-hover); }
+.about-card h4 {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: var(--accent-light);
+  font-family: 'Syne', sans-serif;
+}
+.about-card p { margin-bottom: 0; font-size: 13px; }
+
+.about-features {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-top: 48px;
+}
+
+.about-feature {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 14px;
+  color: var(--text);
+  font-weight: 500;
+}
+.about-feature i {
+  color: var(--accent);
+  font-size: 12px;
+  width: 16px;
+  flex-shrink: 0;
+}
+
+@media (min-width: 1024px) {
+  .about-grid { grid-template-columns: 1fr 1.1fr; gap: 100px; }
+}
+@media (max-width: 600px) {
+  .about-cards { grid-template-columns: 1fr; }
+  .about-features { grid-template-columns: 1fr; }
+  .about-image-wrap img { height: 360px; }
+  .about-image-wrap::before { top: 12px; left: 12px; right: -12px; bottom: -12px; }
+}
+
+/* ═══════════════════════════════════════
+   PROGRAMS SECTION
+   ═══════════════════════════════════════ */
+
+.programs { background: var(--surface); }
+
+.programs-header {
+  text-align: center;
+  max-width: 600px;
+  margin: 0 auto 64px;
+}
+
+.programs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 20px;
+}
+
+.program-card {
+  padding: 40px 32px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  transition: var(--transition);
+  position: relative;
+  overflow: hidden;
+}
+.program-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0;
+  width: 3px;
+  height: 0;
+  background: var(--accent);
+  transition: height 0.4s ease;
+}
+.program-card:hover {
+  border-color: var(--border-hover);
+  transform: translateY(-4px);
+}
+.program-card:hover::before { height: 100%; }
+
+.program-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-sm);
+  background: var(--accent-glow);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--accent-light);
+  font-size: 20px;
+  margin-bottom: 24px;
+}
+
+.program-card h3 {
+  font-size: 18px;
+  margin-bottom: 12px;
+  font-family: 'Syne', sans-serif;
+}
+
+.program-card .desc { font-size: 14px; color: var(--text-secondary); line-height: 1.7; margin-bottom: 16px; }
+.program-card .target { font-size: 12px; color: var(--accent-light); font-weight: 500; margin-bottom: 20px; display: block; }
+
+.program-link {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+  transition: var(--transition);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.program-link:hover { color: var(--accent-light); gap: 12px; }
+
+@media (max-width: 700px) {
+  .programs-grid { grid-template-columns: 1fr; }
+}
+
+/* ═══════════════════════════════════════
+   GALLERY SECTION
+   ═══════════════════════════════════════ */
+
+.gallery { background: var(--surface); }
+
+.gallery-header {
+  text-align: center;
+  max-width: 600px;
+  margin: 0 auto 64px;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-auto-rows: 240px;
+  gap: 8px;
+}
+
+.gallery-item {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+}
+
+.gallery-item:nth-child(1) { grid-row: span 2; }
+.gallery-item:nth-child(4) { grid-column: span 2; }
+
+.gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+.gallery-item:hover img { transform: scale(1.08); }
+
+.gallery-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(10,10,10,0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: var(--transition);
+}
+.gallery-item:hover .gallery-overlay { opacity: 1; }
+.gallery-overlay i {
+  font-size: 24px;
+  color: var(--white);
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  border: 1px solid rgba(255,255,255,0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transform: scale(0.8);
+  transition: var(--transition);
+}
+.gallery-item:hover .gallery-overlay i { transform: scale(1); }
+
+@media (max-width: 768px) {
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+    grid-auto-rows: 200px;
+  }
+  .gallery-item:nth-child(1) { grid-row: span 1; }
+  .gallery-item:nth-child(4) { grid-column: span 1; }
+}
+@media (max-width: 480px) {
+  .gallery-grid { grid-template-columns: 1fr; grid-auto-rows: 260px; }
+}
+
+/* ═══════════════════════════════════════
+   LIGHTBOX
+   ═══════════════════════════════════════ */
+
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  background: rgba(0,0,0,0.95);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  visibility: hidden;
+  transition: var(--transition);
+  padding: 40px;
+}
+.lightbox.active { opacity: 1; visibility: visible; }
+
+.lightbox img {
+  max-width: 90vw;
+  max-height: 85vh;
+  object-fit: contain;
+  border-radius: var(--radius-sm);
+  transform: scale(0.9);
+  transition: transform 0.4s ease;
+}
+.lightbox.active img { transform: scale(1); }
+
+.lightbox-close {
+  position: absolute;
+  top: 24px;
+  right: 24px;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 1px solid rgba(255,255,255,0.2);
+  color: var(--white);
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: var(--transition);
+  background: transparent;
+}
+.lightbox-close:hover { border-color: var(--white); }
+
+/* ═══════════════════════════════════════
+   MEMBERSHIP SECTION
+   ═══════════════════════════════════════ */
+
+.membership { background: var(--bg); }
+
+.membership-header {
+  text-align: center;
+  max-width: 600px;
+  margin: 0 auto 64px;
+}
+
+.membership-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.membership-card {
+  padding: 40px 32px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  transition: var(--transition);
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+.membership-card:hover {
+  border-color: var(--border-hover);
+  transform: translateY(-4px);
+}
+
+.membership-card.featured {
+  border-color: var(--accent);
+  background: linear-gradient(165deg, rgba(90,122,82,0.08) 0%, var(--card) 40%);
+}
+
+.membership-badge {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--bg);
+  background: var(--accent-light);
+  padding: 4px 12px;
+  border-radius: 4px;
+}
+
+.membership-plan {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--accent-light);
+  margin-bottom: 8px;
+}
+
+.membership-price {
+  font-family: 'Syne', sans-serif;
+  font-size: 36px;
+  font-weight: 800;
+  color: var(--white);
+  line-height: 1;
+  margin-bottom: 4px;
+}
+.membership-price span { font-size: 14px; font-weight: 400; color: var(--text-secondary); }
+
+.membership-period {
+  font-size: 13px;
+  color: var(--text-secondary);
+  margin-bottom: 28px;
+}
+
+.membership-savings {
+  font-size: 12px;
+  color: var(--accent);
+  font-weight: 600;
+  margin-bottom: 28px;
+  padding: 8px 0;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.membership-features {
+  flex: 1;
+  margin-bottom: 28px;
+}
+.membership-features li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+  color: var(--text-secondary);
+  padding: 10px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.03);
+}
+.membership-features li:last-child { border-bottom: none; }
+.membership-features li i { font-size: 10px; color: var(--accent); width: 14px; flex-shrink: 0; }
+
+.membership-cta {
+  display: block;
+  text-align: center;
+  padding: 14px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  border: 1px solid var(--border-hover);
+  color: var(--text);
+  transition: var(--transition);
+}
+.membership-cta:hover {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--white);
+}
+.membership-card.featured .membership-cta {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--white);
+}
+.membership-card.featured .membership-cta:hover {
+  background: #6d8f64;
+  border-color: #6d8f64;
+}
+
+.membership-note {
+  text-align: center;
+  margin-top: 40px;
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+.membership-note a { color: var(--accent-light); text-decoration: underline; text-underline-offset: 3px; }
+
+/* ═══════════════════════════════════════
+   TRAINERS SECTION
+   ═══════════════════════════════════════ */
+
+.trainers { background: var(--surface); }
+
+.trainers-header {
+  text-align: center;
+  max-width: 600px;
+  margin: 0 auto 64px;
+}
+
+.trainers-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.trainer-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  transition: var(--transition);
+}
+.trainer-card:hover {
+  border-color: var(--border-hover);
+  transform: translateY(-4px);
+}
+
+.trainer-photo {
+  width: 100%;
+  aspect-ratio: 4/5;
+  background: linear-gradient(135deg, var(--surface), #1f1f1f);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.trainer-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+.trainer-card:hover .trainer-photo img { transform: scale(1.04); }
+
+.trainer-placeholder {
+  font-family: 'Syne', sans-serif;
+  font-size: 42px;
+  font-weight: 800;
+  color: rgba(255,255,255,0.08);
+  letter-spacing: 2px;
+}
+
+.trainer-info {
+  padding: 28px;
+}
+
+.trainer-info h3 {
+  font-family: 'Syne', sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.trainer-role {
+  font-size: 12px;
+  color: var(--accent-light);
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  margin-bottom: 8px;
+}
+
+.trainer-exp {
+  font-size: 12px;
+  color: var(--text-secondary);
+  margin-bottom: 16px;
+}
+
+.trainer-social {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  color: var(--text-secondary);
+  transition: var(--transition);
+  padding: 8px 14px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+}
+.trainer-social:hover { color: var(--accent-light); border-color: var(--accent); }
+
+/* ═══════════════════════════════════════
+   TESTIMONIALS SECTION
+   ═══════════════════════════════════════ */
+
+.testimonials { background: var(--bg); }
+
+.testimonials-header {
+  text-align: center;
+  max-width: 600px;
+  margin: 0 auto 64px;
+}
+
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.testimonial-card {
+  padding: 40px 32px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  transition: var(--transition);
+  position: relative;
+}
+.testimonial-card:hover { border-color: var(--border-hover); }
+
+.testimonial-card .quote-mark {
+  font-family: Georgia, serif;
+  font-size: 80px;
+  line-height: 1;
+  color: rgba(255,255,255,0.04);
+  position: absolute;
+  top: 16px;
+  left: 24px;
+}
+
+.testimonial-stars {
+  display: flex;
+  gap: 3px;
+  margin-bottom: 20px;
+}
+.testimonial-stars i {
+  font-size: 12px;
+  color: var(--accent-light);
+}
+
+.testimonial-text {
+  font-size: 15px;
+  font-style: italic;
+  color: var(--text);
+  line-height: 1.8;
+  margin-bottom: 28px;
+}
+
+.testimonial-author {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.testimonial-avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Syne', sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--accent-light);
+  flex-shrink: 0;
+}
+
+.testimonial-name {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--white);
+}
+.testimonial-meta {
+  font-size: 11px;
+  color: var(--accent-light);
+  letter-spacing: 0.5px;
+  margin-top: 2px;
+}
+
+/* Mobile: horizontal scroll */
+@media (max-width: 1024px) {
+  .testimonials-grid {
+    grid-template-columns: none;
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    gap: 16px;
+    padding-bottom: 16px;
+    scrollbar-width: none;
+  }
+  .testimonials-grid::-webkit-scrollbar { display: none; }
+  .testimonial-card {
+    min-width: 85vw;
+    scroll-snap-align: start;
+    flex-shrink: 0;
+  }
+}
+@media (min-width: 1025px) and (max-width: 1200px) {
+  .testimonials-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* ═══════════════════════════════════════
+   CTA SECTION
+   ═══════════════════════════════════════ */
+
+.cta-banner {
+  padding: 120px 0;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  background: var(--surface);
+}
+
+.cta-banner::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse at 50% 50%, rgba(90,122,82,0.08) 0%, transparent 60%);
+  pointer-events: none;
+}
+
+.cta-banner .container { position: relative; z-index: 1; }
+
+.cta-banner h2 {
+  font-size: clamp(2rem, 4.5vw, 3.5rem);
+  font-weight: 800;
+  margin-bottom: 16px;
+  letter-spacing: -0.01em;
+}
+
+.cta-banner p {
+  font-size: 17px;
+  color: var(--text-secondary);
+  margin-bottom: 40px;
+  max-width: 500px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.cta-buttons {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* ═══════════════════════════════════════
+   CONTACT SECTION
+   ═══════════════════════════════════════ */
+
+.contact { background: var(--bg); }
+
+.contact-header {
+  text-align: center;
+  max-width: 600px;
+  margin: 0 auto 64px;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 48px;
+}
+
+.contact-info h3 {
+  font-family: 'Syne', sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 32px;
+}
+
+.contact-items {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.contact-item {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+.contact-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--accent-light);
+  font-size: 16px;
+  flex-shrink: 0;
+}
+
+.contact-detail { font-size: 14px; color: var(--text-secondary); line-height: 1.7; }
+.contact-detail strong {
+  display: block;
+  color: var(--white);
+  font-size: 12px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+.contact-detail a { color: var(--accent-light); transition: var(--transition); }
+.contact-detail a:hover { color: var(--white); }
+
+.contact-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 32px;
+}
+
+.contact-action {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 14px 24px;
+  border-radius: var(--radius-sm);
+  font-weight: 600;
+  font-size: 13px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  transition: var(--transition);
+}
+.contact-action.call {
+  background: var(--card);
+  border: 1px solid var(--border);
+  color: var(--text);
+}
+.contact-action.call:hover { border-color: var(--accent); color: var(--white); }
+.contact-action.whatsapp {
+  background: #25D366;
+  color: #000;
+}
+.contact-action.whatsapp:hover { background: #2be06e; transform: translateY(-2px); box-shadow: 0 8px 30px rgba(37,211,102,0.25); }
+.contact-action.directions {
+  background: transparent;
+  border: 1px solid var(--border);
+  color: var(--text-secondary);
+}
+.contact-action.directions:hover { border-color: var(--border-hover); color: var(--white); }
+
+.timings {
+  margin-top: 32px;
+  padding: 24px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+}
+
+.timings h4 {
+  font-family: 'Syne', sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--accent-light);
+  margin-bottom: 16px;
+}
+
+.timing-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  padding: 8px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.03);
+  color: var(--text-secondary);
+}
+.timing-row:last-child { border-bottom: none; }
+.timing-row .day { color: var(--text); font-weight: 500; }
+.timing-row .closed { color: #c44; }
+
+/* Right column */
+.contact-right {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.map-container {
+  border-radius: var(--radius);
+  overflow: hidden;
+  border: 1px solid var(--border);
+}
+
+.map-container iframe {
+  width: 100%;
+  height: 320px;
+  display: block;
+  border: none;
+  filter: grayscale(70%) contrast(1.1) brightness(0.8);
+}
+
+.inquiry-card {
+  padding: 32px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.inquiry-card h4 {
+  font-family: 'Syne', sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+.inquiry-card p {
+  font-size: 13px;
+  color: var(--text-secondary);
+  line-height: 1.8;
+  margin-bottom: 20px;
+}
+
+.inquiry-cta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  padding: 14px;
+  border-radius: var(--radius-sm);
+  background: #25D366;
+  color: #000;
+  font-weight: 700;
+  font-size: 13px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  transition: var(--transition);
+}
+.inquiry-cta:hover { background: #2be06e; transform: translateY(-2px); }
+
+@media (min-width: 1024px) {
+  .contact-grid { grid-template-columns: 1fr 1fr; gap: 80px; }
+}
+
+/* ═══════════════════════════════════════
+   FOOTER
+   ═══════════════════════════════════════ */
+
+.footer {
+  background: #050505;
+  border-top: 1px solid var(--border);
+  padding: 80px 0 32px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 60px;
+  margin-bottom: 60px;
+}
+
+.footer-brand-name {
+  font-family: 'Syne', sans-serif;
+  font-size: 18px;
+  font-weight: 800;
+  color: var(--white);
+  letter-spacing: 3px;
+  margin-bottom: 16px;
+}
+
+.footer-desc {
+  font-size: 13px;
+  color: var(--text-secondary);
+  line-height: 1.8;
+  max-width: 300px;
+  margin-bottom: 24px;
+}
+
+.footer-social {
+  display: flex;
+  gap: 10px;
+}
+
+.footer-social a {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-sm);
+  background: var(--card);
+  border: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-secondary);
+  font-size: 15px;
+  transition: var(--transition);
+}
+.footer-social a:hover { color: var(--accent-light); border-color: var(--accent); }
+
+.footer-col h4 {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--accent-light);
+  margin-bottom: 20px;
+  font-family: 'Syne', sans-serif;
+}
+
+.footer-links {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.footer-links a {
+  font-size: 13px;
+  color: var(--text-secondary);
+  transition: var(--transition);
+}
+.footer-links a:hover { color: var(--white); padding-left: 4px; }
+
+.footer-bottom {
+  border-top: 1px solid var(--border);
+  padding-top: 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.footer-copy {
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+.footer-copy span { color: var(--accent-light); }
+
+@media (max-width: 900px) {
+  .footer-grid { grid-template-columns: 1fr 1fr; gap: 40px; }
+}
+@media (max-width: 480px) {
+  .footer-grid { grid-template-columns: 1fr; gap: 32px; }
+}
+
+/* ═══════════════════════════════════════
+   FLOATING WHATSAPP
+   ═══════════════════════════════════════ */
+
+.wa-float {
+  position: fixed;
+  bottom: 28px;
+  right: 28px;
+  z-index: 999;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: #25D366;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  box-shadow: 0 4px 24px rgba(37,211,102,0.35);
+  transition: var(--transition);
+}
+.wa-float:hover { transform: scale(1.08) translateY(-2px); box-shadow: 0 8px 32px rgba(37,211,102,0.45); }
+
+/* ═══════════════════════════════════════
+   ANIMATIONS
+   ═══════════════════════════════════════ */
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(24px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(32px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.reveal-left {
+  opacity: 0;
+  transform: translateX(-32px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+.reveal-left.visible { opacity: 1; transform: translateX(0); }
+
+.reveal-right {
+  opacity: 0;
+  transform: translateX(32px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+.reveal-right.visible { opacity: 1; transform: translateX(0); }
+
+/* Stagger children */
+.stagger > * { transition-delay: calc(var(--i, 0) * 0.08s); }
+
+/* ═══════════════════════════════════════
+   ACCESSIBILITY
+   ═══════════════════════════════════════ */
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .reveal, .reveal-left, .reveal-right { opacity: 1; transform: none; }
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent-light);
+  outline-offset: 3px;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0,0,0,0);
+  white-space: nowrap;
+  border: 0;
+}
+
+</style>
+</head>
+<body>
+
+<!-- ═══ LOADER ═══ -->
+<div id="loader" role="status" aria-label="Loading">
+  <div class="loader-brand">VIAN-24</div>
+  <div class="loader-line"><div class="loader-line-fill"></div></div>
+</div>
+
+<!-- ═══ FLOATING WHATSAPP ═══ -->
+<a href="https://wa.me/918850778793" class="wa-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <i class="fab fa-whatsapp"></i>
+</a>
+
+<!-- ═══ NAVIGATION ═══ -->
+<nav class="nav" id="navbar" role="navigation" aria-label="Main navigation">
+  <div class="nav-inner">
+    <a href="#hero" class="nav-logo">VIAN<span>-24</span></a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#programs">Programs</a></li>
+      <li><a href="#membership">Memberships</a></li>
+      <li><a href="#trainers">Trainers</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="https://wa.me/918850778793" class="nav-cta" target="_blank" rel="noopener">Join Today</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- Mobile Sidebar -->
+<div class="sidebar-overlay" id="sidebarOverlay"></div>
+<aside class="mobile-sidebar" id="mobileSidebar" role="navigation" aria-label="Mobile navigation">
+  <a href="#about" onclick="closeSidebar()">About</a>
+  <a href="#programs" onclick="closeSidebar()">Programs</a>
+  <a href="#membership" onclick="closeSidebar()">Memberships</a>
+  <a href="#trainers" onclick="closeSidebar()">Trainers</a>
+  <a href="#contact" onclick="closeSidebar()">Contact</a>
+  <a href="https://wa.me/918850778793" class="sidebar-cta" target="_blank" rel="noopener">Join Today</a>
+</aside>
+
+<!-- ═══ HERO ═══ -->
+<section class="hero" id="hero" aria-label="Hero">
+  <div class="hero-bg"></div>
+
+  <div class="hero-content">
+    <p class="hero-eyebrow">Dapoli, Maharashtra</p>
+    <h1>VIAN-24 GYMNATION</h1>
+    <h2 class="hero-subheadline">Dapoli's Elite Fitness Destination</h2>
+    <p class="hero-sub">Transform your body. Build confidence.<br>Become your strongest self.</p>
+    <div class="hero-buttons">
+      <a href="https://wa.me/918850778793" class="btn btn-primary">Join Today</a>
+      <a href="#programs" class="btn btn-ghost">View Programs</a>
+    </div>
+  </div>
+
+  <div class="scroll-indicator" aria-hidden="true">
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- ═══ TRUST SECTION ═══ -->
+<div class="trust" id="trust" aria-label="Trust metrics">
+  <div class="container">
+    <div class="trust-grid stagger" id="trustGrid">
+      <div class="trust-item reveal" style="--i:0">
+        <div class="trust-number" data-target="1000" data-suffix="+">0</div>
+        <div class="trust-label">Active Members</div>
+      </div>
+      <div class="trust-item reveal" style="--i:1">
+        <div class="trust-number" data-target="500" data-suffix="+">0</div>
+        <div class="trust-label">Transformations</div>
+      </div>
+      <div class="trust-item reveal" style="--i:2">
+        <div class="trust-number" data-target="6" data-suffix="+">0</div>
+        <div class="trust-label">Expert Coaches</div>
+      </div>
+      <div class="trust-item reveal" style="--i:3">
+        <div class="trust-number" data-target="5" data-suffix="-Star">0</div>
+        <div class="trust-label">Reputation</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ ABOUT ═══ -->
+<section class="about" id="about" aria-label="About us">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-image-wrap reveal-left">
+        <img src="images/about.jpg.jpeg" alt="VIAN-24 GYMNATION gym interior" loading="lazy" width="600" height="750">
+      </div>
+      <div class="about-content reveal-right">
+        <div class="section-label">About Us</div>
+        <h2 class="heading-lg">More Than<br>A Gym</h2>
+        <p class="body-lg" style="margin-top:24px;">VIAN-24 GYMNATION is a transformation hub built on discipline, community, and results. Located in the heart of Dapoli, we've created a premium fitness ecosystem where every member receives the tools, guidance, and motivation to become their strongest self.</p>
+        <p class="body-md">With state-of-the-art equipment, certified trainers, and scientifically designed programs, we deliver real results — whether your goal is weight loss, muscle gain, or overall wellness. Over 1000 success stories speak for themselves.</p>
+
+        <div class="about-cards">
+          <div class="about-card">
+            <h4>Our Mission</h4>
+            <p class="body-sm">To make world-class fitness accessible to every individual in Dapoli through personalized training and genuine care for results.</p>
+          </div>
+          <div class="about-card">
+            <h4>Our Vision</h4>
+            <p class="body-sm">To build Dapoli's strongest, most disciplined, and most confident community through the power of fitness.</p>
+          </div>
+        </div>
+
+        <div class="about-features" role="list">
+          <div class="about-feature" role="listitem"><i class="fas fa-check" aria-hidden="true"></i> Certified & Experienced Trainers</div>
+          <div class="about-feature" role="listitem"><i class="fas fa-check" aria-hidden="true"></i> 500+ Proven Transformations</div>
+          <div class="about-feature" role="listitem"><i class="fas fa-check" aria-hidden="true"></i> Premium Equipment & Facilities</div>
+          <div class="about-feature" role="listitem"><i class="fas fa-check" aria-hidden="true"></i> Personalized Diet & Workout Plans</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ PROGRAMS ═══ -->
+<section class="programs" id="programs" aria-label="Programs">
+  <div class="container">
+    <div class="programs-header reveal">
+      <div class="section-label">What We Offer</div>
+      <h2 class="heading-lg">Fitness Programs</h2>
+      <p class="body-md" style="margin-top:16px;">Tailored programs designed to meet your unique goals — from weight loss to elite performance training.</p>
+    </div>
+
+    <div class="programs-grid stagger">
+      <div class="program-card reveal" style="--i:0">
+        <div class="program-icon"><i class="fas fa-fire-flame-curved" aria-hidden="true"></i></div>
+        <h3>Weight Loss</h3>
+        <p class="desc">Science-backed fat-loss programs combining cardio, HIIT, and custom nutrition plans designed for guaranteed, sustainable results.</p>
+        <span class="target">For those looking to shed fat and transform their physique</span>
+        <a href="https://wa.me/918850778793?text=Hi%2C%20I%27m%20interested%20in%20the%20Weight%20Loss%20program" class="program-link">Learn More <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+      </div>
+
+      <div class="program-card reveal" style="--i:1">
+        <div class="program-icon"><i class="fas fa-dumbbell" aria-hidden="true"></i></div>
+        <h3>Muscle Gain</h3>
+        <p class="desc">Progressive overload training with compound lifts, hypertrophy protocols, and protein-rich diet coaching for serious mass building.</p>
+        <span class="target">For those ready to build strength and serious muscle</span>
+        <a href="https://wa.me/918850778793?text=Hi%2C%20I%27m%20interested%20in%20the%20Muscle%20Gain%20program" class="program-link">Learn More <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+      </div>
+
+      <div class="program-card reveal" style="--i:2">
+        <div class="program-icon"><i class="fas fa-bullseye" aria-hidden="true"></i></div>
+        <h3>Personal Training</h3>
+        <p class="desc">One-on-one dedicated sessions with our top trainers for accelerated, fully customized transformation with advanced techniques.</p>
+        <span class="target">For those who want maximum results in minimum time</span>
+        <a href="https://wa.me/918850778793?text=Hi%2C%20I%27m%20interested%20in%20Personal%20Training" class="program-link">Learn More <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+      </div>
+
+      <div class="program-card reveal" style="--i:3">
+        <div class="program-icon"><i class="fas fa-heart-pulse" aria-hidden="true"></i></div>
+        <h3>Women's Fitness</h3>
+        <p class="desc">A safe, dedicated, and empowering training environment designed specifically for women's health, wellness, and fitness goals.</p>
+        <span class="target">For women seeking a supportive fitness community</span>
+        <a href="https://wa.me/918850778793?text=Hi%2C%20I%27m%20interested%20in%20Women%27s%20Fitness" class="program-link">Learn More <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+      </div>
+
+      <div class="program-card reveal" style="--i:4">
+        <div class="program-icon"><i class="fas fa-graduation-cap" aria-hidden="true"></i></div>
+        <h3>Student Fitness</h3>
+        <p class="desc">Budget-friendly annual plans designed for students — get premium fitness guidance, group sessions, and diet support at an affordable rate.</p>
+        <span class="target">For students who want to invest in their health early</span>
+        <a href="https://wa.me/918850778793?text=Hi%2C%20I%27m%20interested%20in%20the%20Student%20Plan" class="program-link">Learn More <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+      </div>
+
+      <div class="program-card reveal" style="--i:5">
+        <div class="program-icon"><i class="fas fa-arrows-rotate" aria-hidden="true"></i></div>
+        <h3>Body Recomposition</h3>
+        <p class="desc">Lose fat and build muscle simultaneously with our scientifically designed recomp protocol combining nutrition timing and training periodization.</p>
+        <span class="target">For those who want to reshape their entire physique</span>
+        <a href="https://wa.me/918850778793?text=Hi%2C%20I%27m%20interested%20in%20Body%20Recomposition" class="program-link">Learn More <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ GALLERY ═══ -->
+<section class="gallery" id="gallery" aria-label="Gallery">
+  <div class="container">
+    <div class="gallery-header reveal">
+      <div class="section-label">Our Space</div>
+      <h2 class="heading-lg">The Facility</h2>
+      <p class="body-md" style="margin-top:16px;">A premium training environment built for serious results. Clean, equipped, and designed to inspire.</p>
+    </div>
+
+    <div class="gallery-grid stagger">
+      <div class="gallery-item reveal" style="--i:0" onclick="openLightbox(this)">
+        <img src="images/g1.jpg.jpeg" alt="Gym facility photo" loading="lazy">
+        <div class="gallery-overlay"><i class="fas fa-expand" aria-hidden="true"></i></div>
+      </div>
+      <div class="gallery-item reveal" style="--i:1" onclick="openLightbox(this)">
+        <img src="images/g2.jpg.jpeg" alt="Gym equipment photo" loading="lazy">
+        <div class="gallery-overlay"><i class="fas fa-expand" aria-hidden="true"></i></div>
+      </div>
+      <div class="gallery-item reveal" style="--i:2" onclick="openLightbox(this)">
+        <img src="images/g3.jpg.jpeg" alt="Training area photo" loading="lazy">
+        <div class="gallery-overlay"><i class="fas fa-expand" aria-hidden="true"></i></div>
+      </div>
+      <div class="gallery-item reveal" style="--i:3" onclick="openLightbox(this)">
+        <img src="images/g4.jpg.jpeg" alt="Gym atmosphere photo" loading="lazy">
+        <div class="gallery-overlay"><i class="fas fa-expand" aria-hidden="true"></i></div>
+      </div>
+      <div class="gallery-item reveal" style="--i:4" onclick="openLightbox(this)">
+        <img src="images/g5.jpg.jpeg" alt="Gym interior photo" loading="lazy">
+        <div class="gallery-overlay"><i class="fas fa-expand" aria-hidden="true"></i></div>
+      </div>
+      <div class="gallery-item reveal" style="--i:5" onclick="openLightbox(this)">
+        <img src="images/g6.jpg.jpeg" alt="Fitness equipment photo" loading="lazy">
+        <div class="gallery-overlay"><i class="fas fa-expand" aria-hidden="true"></i></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox" role="dialog" aria-label="Image viewer">
+  <button class="lightbox-close" onclick="closeLightbox()" aria-label="Close viewer"><i class="fas fa-xmark"></i></button>
+  <img id="lightboxImg" src="" alt="Gallery image enlarged">
+</div>
+
+<!-- ═══ MEMBERSHIP ═══ -->
+<section class="membership" id="membership" aria-label="Membership plans">
+  <div class="container">
+    <div class="membership-header reveal">
+      <div class="section-label">Investment In You</div>
+      <h2 class="heading-lg">Membership Plans</h2>
+      <p class="body-md" style="margin-top:16px;">Transparent pricing. No hidden fees. Choose the plan that fits your commitment level.</p>
+    </div>
+
+    <div class="membership-grid stagger">
+
+      <div class="membership-card reveal" style="--i:0">
+        <div class="membership-plan">Monthly</div>
+        <div class="membership-price">&#8377;1,500<span>/mo</span></div>
+        <div class="membership-period">Gym + Cardio Access</div>
+        <ul class="membership-features">
+          <li><i class="fas fa-check" aria-hidden="true"></i> Full gym access</li>
+          <li><i class="fas fa-check" aria-hidden="true"></i> Cardio zone access</li>
+          <li><i class="fas fa-check" aria-hidden="true"></i> Group sessions</li>
+          <li><i class="fas fa-check" aria-hidden="true"></i> Locker facility</li>
+        </ul>
+        <a href="https://wa.me/918850778793?text=Hi%2C%20I%27m%20interested%20in%20the%20Monthly%20plan" class="membership-cta" target="_blank" rel="noopener">Get Started</a>
+      </div>
+
+      <div class="membership-card reveal" style="--i:1">
+        <div class="membership-plan">Quarterly</div>
+        <div class="membership-price">&#8377;3,999<span>/3mo</span></div>
+        <div class="membership-period">Gym + Cardio Access</div>
+        <div class="membership-savings">Save &#8377;500 vs monthly</div>
+        <ul class="membership-features">
+          <li><i class="fas fa-check" aria-hidden="true"></i> Full gym access</li>
+          <li><i class="fas fa-check" aria-hidden="true"></i> Cardio zone access</li>
+          <li><i class="fas fa-check" aria-hidden="true"></i> Group sessions</li>
+          <li><i class="fas fa-check" aria-hidden="true"></i> Basic diet guidance</li>
+          <li><i class="fas fa-check" aria-hidden="true"></i> Locker facility</li>
+        </ul>
+        <a href="https://wa.me/918850778793?text=Hi%2C%20I%27m%20interested%20in%20the%20Quarterly%20plan" class="membership-cta" target="_blank" rel="noopener">Get Started</a>
+      </div>
+
+      <div class="membership-card reveal" style="--i:2">
+        <div class="membership-plan">Half-Yearly</div>
+        <div class="membership-price">&#8377;7,200<span>/6mo</span></div>
+        <div class="membership-period">Gym + Cardio Access</div>
+        <div class="membership-savings">Save &#8377;1,800 vs monthly</div>
+        <ul class="membership-features">
+          <li><i class="fas fa-check" aria-hidden="true"></i> Full gym access</li>
+          <li><i class="fas fa-check" aria-hidden="true"></i> Cardio zone access</li>
+          <li><i class="fas fa-check" aria-hidden="true"></i> Group sessions</li>
+          <li><i class="fas fa-check" aria-hidden="true"></i> Diet consultation</li>
+          <li><i class="fas fa-check" aria-hidden="true"></i> Progress tracking</li>
+          <li><i class="fas fa-check" aria-hidden="true"></i> Locker facility</li>
+        </ul>
+        <a href="https://wa.me/918850778793?text=Hi%2C%20I%27m%20interested%20in%20the%20Half-Yearly%20plan" class="membership-cta" target="_blank" rel="noopener">Get Started</a>
+      </div>
+
+      <div class="membership-card featured reveal" style="--i:3">
+        <div class="membership-badge">Best Value</div>
+        <div class="membership-plan">Annual</div>
+        <div class="membership-price">&#8377;12,999<span>/yr</span></div>
+        <div class="membership-period">Gym + Cardio Access</div>
+        <div class="membership-savings">Save &#8377;5,000+ vs monthly</div>
+        <ul class="membership-features">
+          <li><i class="fas fa-check" aria-hidden="true"></i> Full gym access</li>
+          <li><i class="fas fa-check" aria-hidden="true"></i> Cardio zone access</li>
+          <li><i class="fas fa-check" aria-hidden="true"></i> All group sessions</li>
+          <li><i class="fas fa-check" aria-hidden="true"></i> Custom diet plan</li>
+          <li><i class="fas fa-check" aria-hidden="true"></i> Progress tracking</li>
+          <li><i class="fas fa-check" aria-hidden="true"></i> Priority support</li>
+          <li><i class="fas fa-check" aria-hidden="true"></i> Locker facility</li>
+        </ul>
+        <a href="https://wa.me/918850778793?text=Hi%2C%20I%27m%20interested%20in%20the%20Annual%20plan" class="membership-cta" target="_blank" rel="noopener">Join Now</a>
+      </div>
+
+    </div>
+
+    <p class="membership-note reveal">Specialized plans also available: <a href="https://wa.me/918850778793?text=Hi%2C%20I%27d%20like%20to%20know%20about%20Student%2FFemale%2FPersonal%20Training%20plans">Student (&#8377;6,999/yr)</a> &middot; <a href="https://wa.me/918850778793?text=Hi%2C%20I%27d%20like%20to%20know%20about%20the%20Female%20plan">Female (&#8377;7,999/yr)</a> &middot; <a href="https://wa.me/918850778793?text=Hi%2C%20I%27d%20like%20to%20know%20about%20Personal%20Training">Personal Training (&#8377;5,999/mo)</a></p>
+  </div>
+</section>
+
+<!-- ═══ TRAINERS ═══ -->
+<section class="trainers" id="trainers" aria-label="Trainers">
+  <div class="container">
+    <div class="trainers-header reveal">
+      <div class="section-label">Meet The Team</div>
+      <h2 class="heading-lg">Expert Trainers</h2>
+      <p class="body-md" style="margin-top:16px;">Certified, passionate, and dedicated to your transformation.</p>
+    </div>
+
+    <div class="trainers-grid stagger">
+
+      <div class="trainer-card reveal" style="--i:0">
+        <div class="trainer-photo">
+          <img src="images/shubham.image.jpg" alt="Shubham Davande" loading="lazy">
+        </div>
+        <div class="trainer-info">
+          <h3>Shubham Davande</h3>
+          <div class="trainer-role">Owner</div>
+          <div class="trainer-exp">5 Years Experience</div>
+          <div class="trainer-exp" style="margin-top:-8px; font-size:11px; color:var(--accent-light); font-weight:600;">ICN India 3rd Place &middot; Mr India Men's Physique 4th</div>
+          <a href="https://www.instagram.com/shred_x_shubham" class="trainer-social" target="_blank" rel="noopener"><i class="fab fa-instagram" aria-hidden="true"></i> @shred_x_shubham</a>
+        </div>
+      </div>
+
+      <div class="trainer-card reveal" style="--i:1">
+        <div class="trainer-photo">
+          <img src="images/aditya arekar.jpg" alt="Aditya Arekar" loading="lazy">
+        </div>
+        <div class="trainer-info">
+          <h3>Aditya Arekar</h3>
+          <div class="trainer-role">IFSA Trainer</div>
+          <div class="trainer-exp">5 Years Experience</div>
+          <div class="trainer-exp" style="margin-top:-8px; font-size:11px; color:var(--accent-light); font-weight:600;">K11 Certified</div>
+          <a href="https://www.instagram.com/aditya.arekar.027" class="trainer-social" target="_blank" rel="noopener"><i class="fab fa-instagram" aria-hidden="true"></i> @aditya.arekar.027</a>
+        </div>
+      </div>
+
+      <div class="trainer-card reveal" style="--i:2">
+        <div class="trainer-photo">
+          <img src="images/abhinay.jpg" alt="Abhinay Pawar" loading="lazy">
+        </div>
+        <div class="trainer-info">
+          <h3>Abhinay Pawar</h3>
+          <div class="trainer-role">Trainer</div>
+          <div class="trainer-exp">4 Years Experience</div>
+          <a href="https://www.instagram.com/abhinay_pawar007" class="trainer-social" target="_blank" rel="noopener"><i class="fab fa-instagram" aria-hidden="true"></i> @abhinay_pawar007</a>
+        </div>
+      </div>
+
+      <div class="trainer-card reveal" style="--i:3">
+        <div class="trainer-photo">
+          <img src="images/kumar chougle.jpg" alt="Kumar Chougule" loading="lazy">
+        </div>
+        <div class="trainer-info">
+          <h3>Kumar Chougule</h3>
+          <div class="trainer-role">Trainer</div>
+          <div class="trainer-exp">4 Years Experience</div>
+          <a href="https://www.instagram.com/kumarchougule80" class="trainer-social" target="_blank" rel="noopener"><i class="fab fa-instagram" aria-hidden="true"></i> @kumarchougule80</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══ TESTIMONIALS ═══ -->
+<section class="testimonials" id="testimonials" aria-label="Testimonials">
+  <div class="container">
+    <div class="testimonials-header reveal">
+      <div class="section-label">Member Stories</div>
+      <h2 class="heading-lg">What Members Say</h2>
+    </div>
+
+    <div class="testimonials-grid stagger">
+
+      <div class="testimonial-card reveal" style="--i:0">
+        <span class="quote-mark" aria-hidden="true">&ldquo;</span>
+        <div class="testimonial-stars" aria-label="5 out of 5 stars">
+          <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+        </div>
+        <p class="testimonial-text">"I lost 28 kilograms in just 5 months at VIAN-24. The trainers are incredible and the environment is so motivating. Best decision of my life. This gym truly delivers on its promise."</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">RK</div>
+          <div>
+            <div class="testimonial-name">Rohan Kadam</div>
+            <div class="testimonial-meta">Weight Loss &middot; 28 KG Lost</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card reveal" style="--i:1">
+        <span class="quote-mark" aria-hidden="true">&ldquo;</span>
+        <div class="testimonial-stars" aria-label="5 out of 5 stars">
+          <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+        </div>
+        <p class="testimonial-text">"As a student, the annual plan is unbeatable value. The gym has all modern equipment and the trainers genuinely care about your progress. My physique has completely transformed in one year."</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">SP</div>
+          <div>
+            <div class="testimonial-name">Sameer Patil</div>
+            <div class="testimonial-meta">Student Plan &middot; Muscle Gain</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card reveal" style="--i:2">
+        <span class="quote-mark" aria-hidden="true">&ldquo;</span>
+        <div class="testimonial-stars" aria-label="5 out of 5 stars">
+          <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+        </div>
+        <p class="testimonial-text">"The women's fitness zone here is the best in Dapoli. The trainers tailored my entire workout to my goals and I feel so confident now. I've recommended all my friends to join VIAN-24."</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">AS</div>
+          <div>
+            <div class="testimonial-name">Ananya Sawant</div>
+            <div class="testimonial-meta">Women's Fitness &middot; Full Transformation</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══ CTA SECTION ═══ -->
+<section class="cta-banner" aria-label="Call to action">
+  <div class="container">
+    <h2>Your Transformation<br>Starts Today.</h2>
+    <p>Join Dapoli's most trusted fitness community.</p>
+    <div class="cta-buttons">
+      <a href="https://wa.me/918850778793?text=Hi%2C%20I%20want%20to%20join%20VIAN-24%20GYMNATION" class="btn btn-primary" target="_blank" rel="noopener">Join Now</a>
+      <a href="https://wa.me/918850778793?text=Hi%2C%20I%27d%20like%20to%20book%20a%20free%20visit%20to%20VIAN-24" class="btn btn-ghost" target="_blank" rel="noopener">Book A Free Visit</a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ CONTACT ═══ -->
+<section class="contact" id="contact" aria-label="Contact">
+  <div class="container">
+    <div class="contact-header reveal">
+      <div class="section-label">Get In Touch</div>
+      <h2 class="heading-lg">Start Your Journey</h2>
+      <p class="body-md" style="margin-top:16px;">Ready to transform? Reach out and we'll get you started today.</p>
+    </div>
+
+    <div class="contact-grid">
+      <div class="reveal-left">
+        <div class="contact-info">
+          <h3>Contact Information</h3>
+          <div class="contact-items">
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fas fa-phone" aria-hidden="true"></i></div>
+              <div class="contact-detail">
+                <strong>Call Us</strong>
+                <a href="tel:+918850778793">+91 88507 78793</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fab fa-whatsapp" aria-hidden="true"></i></div>
+              <div class="contact-detail">
+                <strong>WhatsApp</strong>
+                <a href="https://wa.me/918850778793" target="_blank" rel="noopener">+91 88507 78793</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fas fa-location-dot" aria-hidden="true"></i></div>
+              <div class="contact-detail">
+                <strong>Address</strong>
+                2nd Floor, Phatak Capital,<br>
+                Dapoli - Harnai Road,<br>
+                Maharashtra 415712
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-actions">
+            <a href="tel:+918850778793" class="contact-action call"><i class="fas fa-phone" aria-hidden="true"></i> Call Now</a>
+            <a href="https://wa.me/918850778793" class="contact-action whatsapp" target="_blank" rel="noopener"><i class="fab fa-whatsapp" aria-hidden="true"></i> WhatsApp Now</a>
+            <a href="https://maps.google.com/?q=Phatak+Capital+Dapoli+Harnai+Road+Maharashtra+415712" class="contact-action directions" target="_blank" rel="noopener"><i class="fas fa-diamond-turn-right" aria-hidden="true"></i> Get Directions</a>
+          </div>
+
+          <div class="timings">
+            <h4>Opening Hours</h4>
+            <div class="timing-row"><span class="day">Monday &ndash; Saturday</span><span>6:00 AM &ndash; 10:00 PM</span></div>
+            <div class="timing-row"><span class="day">Sunday</span><span class="closed">Closed</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-right reveal-right">
+        <div class="map-container">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3796.!2d73.17!3d17.76!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2sDapoli%20Harnai%20Road!5e0!3m2!1sen!2sin!4v1"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="VIAN-24 GYMNATION location on Google Maps">
+          </iframe>
+        </div>
+
+        <div class="inquiry-card">
+          <h4>Ready to Begin?</h4>
+          <p>Message us on WhatsApp for instant response about memberships, programs, and any queries you have.</p>
+          <a href="https://wa.me/918850778793?text=Hi%20VIAN-24%20GYMNATION!%20I%20am%20interested%20in%20joining.%20Please%20share%20membership%20details." class="inquiry-cta" target="_blank" rel="noopener">
+            <i class="fab fa-whatsapp"></i> Start Your Transformation
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ FOOTER ═══ -->
+<footer class="footer" role="contentinfo">
+  <div class="container">
+    <div class="footer-grid">
+
+      <div class="footer-brand">
+        <div class="footer-brand-name">VIAN-24</div>
+        <p class="footer-desc">Dapoli's most premium fitness destination. Transforming lives through science-based training, expert coaching, and an unmatched gym environment.</p>
+        <div class="footer-social">
+          <a href="https://www.instagram.com/shubham_davande26" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://wa.me/918850778793" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          <a href="tel:+918850778793" aria-label="Phone"><i class="fas fa-phone"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#programs">Programs</a></li>
+          <li><a href="#membership">Memberships</a></li>
+          <li><a href="#trainers">Trainers</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Programs</h4>
+        <ul class="footer-links">
+          <li><a href="#programs">Weight Loss</a></li>
+          <li><a href="#programs">Muscle Gain</a></li>
+          <li><a href="#programs">Personal Training</a></li>
+          <li><a href="#programs">Women's Fitness</a></li>
+          <li><a href="#programs">Student Fitness</a></li>
+          <li><a href="#programs">Body Recomposition</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Connect</h4>
+        <ul class="footer-links">
+          <li><a href="tel:+918850778793">+91 88507 78793</a></li>
+          <li><a href="https://wa.me/918850778793" target="_blank" rel="noopener">WhatsApp Us</a></li>
+          <li><a href="https://maps.google.com/?q=Phatak+Capital+Dapoli+Harnai+Road+Maharashtra+415712" target="_blank" rel="noopener">Get Directions</a></li>
+          <li><a href="https://www.instagram.com/shubham_davande26" target="_blank" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <div class="footer-copy">&copy; 2025 <span>VIAN-24 GYMNATION</span>. All rights reserved. Dapoli, Maharashtra.</div>
+      <div class="footer-copy">Crafted for <span>fitness excellence</span></div>
+    </div>
+  </div>
+</footer>
+
+<!-- ═══════════════════════════════════════
+   JAVASCRIPT
+   ═══════════════════════════════════════ -->
+<script>
+(function() {
+  'use strict';
+
+  /* ════════════════════════════════════
+     FUNCTION DECLARATIONS (hoisted)
+     All functions defined BEFORE use.
+     ════════════════════════════════════ */
+
+  function closeSidebar() {
+    var sb = document.getElementById('mobileSidebar');
+    var ov = document.getElementById('sidebarOverlay');
+    var tg = document.getElementById('navToggle');
+    if (sb) sb.classList.remove('open');
+    if (ov) ov.classList.remove('active');
+    if (tg) {
+      tg.classList.remove('active');
+      tg.setAttribute('aria-expanded', 'false');
+    }
+    document.body.style.overflow = '';
+  }
+
+  function openSidebar() {
+    var sb = document.getElementById('mobileSidebar');
+    var ov = document.getElementById('sidebarOverlay');
+    var tg = document.getElementById('navToggle');
+    if (sb) sb.classList.add('open');
+    if (ov) ov.classList.add('active');
+    if (tg) {
+      tg.classList.add('active');
+      tg.setAttribute('aria-expanded', 'true');
+    }
+    document.body.style.overflow = 'hidden';
+  }
+
+  function openLightbox(el) {
+    var img = el.querySelector('img');
+    var lb = document.getElementById('lightbox');
+    var lbImg = document.getElementById('lightboxImg');
+    if (img && lb && lbImg) {
+      lbImg.src = img.src;
+      lbImg.alt = img.alt;
+      lb.classList.add('active');
+      document.body.style.overflow = 'hidden';
+    }
+  }
+
+  function closeLightbox() {
+    var lb = document.getElementById('lightbox');
+    if (lb) {
+      lb.classList.remove('active');
+      document.body.style.overflow = '';
+    }
+  }
+
+  function animateCounters() {
+    var counters = document.querySelectorAll('.trust-number[data-target]');
+    counters.forEach(function(el) {
+      if (el.dataset.animated) return;
+      el.dataset.animated = 'true';
+      var target = parseInt(el.getAttribute('data-target'));
+      var suffix = el.getAttribute('data-suffix') || '';
+      var duration = 1600;
+      var start = performance.now();
+
+      function update(now) {
+        var elapsed = now - start;
+        var progress = Math.min(elapsed / duration, 1);
+        var eased = 1 - Math.pow(1 - progress, 3);
+        var current = Math.floor(eased * target);
+        el.textContent = current + suffix;
+        if (progress < 1) {
+          requestAnimationFrame(update);
+        } else {
+          el.textContent = target + suffix;
+        }
+      }
+      requestAnimationFrame(update);
+    });
+  }
+
+  window.closeSidebar = closeSidebar;
+  window.openLightbox = openLightbox;
+  window.closeLightbox = closeLightbox;
+
+  /* ════════════════════════════════════
+     LOADER
+     ════════════════════════════════════ */
+  window.addEventListener('load', function() {
+    setTimeout(function() {
+      var loader = document.getElementById('loader');
+      if (loader) loader.classList.add('hidden');
+    }, 1800);
+  });
+
+  /* ════════════════════════════════════
+     NAVBAR SCROLL EFFECT
+     ════════════════════════════════════ */
+  var nav = document.getElementById('navbar');
+  var isScrolled = false;
+  window.addEventListener('scroll', function() {
+    var should = window.scrollY > 60;
+    if (should !== isScrolled) {
+      isScrolled = should;
+      if (nav) nav.classList.toggle('scrolled', isScrolled);
+    }
+  }, { passive: true });
+
+  /* ════════════════════════════════════
+     MOBILE SIDEBAR EVENT LISTENERS
+     ════════════════════════════════════ */
+  var toggle = document.getElementById('navToggle');
+  var overlayEl = document.getElementById('sidebarOverlay');
+
+  if (toggle) {
+    toggle.addEventListener('click', function() {
+      var sb = document.getElementById('mobileSidebar');
+      if (sb && sb.classList.contains('open')) {
+        closeSidebar();
+      } else {
+        openSidebar();
+      }
+    });
+  }
+
+  if (overlayEl) {
+    overlayEl.addEventListener('click', closeSidebar);
+  }
+
+  /* ════════════════════════════════════
+     SCROLL REVEAL (IntersectionObserver)
+     ════════════════════════════════════ */
+  var revealEls = document.querySelectorAll('.reveal, .reveal-left, .reveal-right');
+
+  if ('IntersectionObserver' in window) {
+    var revealObserver = new IntersectionObserver(function(entries) {
+      entries.forEach(function(entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.05, rootMargin: '0px 0px -20px 0px' });
+
+    revealEls.forEach(function(el) {
+      revealObserver.observe(el);
+    });
+  } else {
+    // Fallback: show everything immediately
+    revealEls.forEach(function(el) {
+      el.classList.add('visible');
+    });
+  }
+
+  /* ════════════════════════════════════
+     COUNTER ANIMATION
+     ════════════════════════════════════ */
+  var trustSection = document.getElementById('trust');
+
+  if (trustSection && 'IntersectionObserver' in window) {
+    var counterObserver = new IntersectionObserver(function(entries) {
+      entries.forEach(function(entry) {
+        if (entry.isIntersecting) {
+          animateCounters();
+          counterObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.3 });
+    counterObserver.observe(trustSection);
+  }
+
+  /* ════════════════════════════════════
+     LIGHTBOX EVENT LISTENERS
+     ════════════════════════════════════ */
+  var lightboxEl = document.getElementById('lightbox');
+
+  if (lightboxEl) {
+    lightboxEl.addEventListener('click', function(e) {
+      if (e.target === lightboxEl) {
+        closeLightbox();
+      }
+    });
+  }
+
+  /* ════════════════════════════════════
+     KEYBOARD SHORTCUTS
+     ════════════════════════════════════ */
+  document.addEventListener('keydown', function(e) {
+    if (e.key === 'Escape') {
+      closeLightbox();
+      closeSidebar();
+    }
+  });
+
+  /* ════════════════════════════════════
+     SMOOTH SCROLL FOR ANCHOR LINKS
+     ════════════════════════════════════ */
+  document.querySelectorAll('a[href^="#"]').forEach(function(a) {
+    a.addEventListener('click', function(e) {
+      var id = this.getAttribute('href');
+      if (id && id.length > 1) {
+        var targetEl = document.querySelector(id);
+        if (targetEl) {
+          e.preventDefault();
+          var offset = 80;
+          var top = targetEl.getBoundingClientRect().top + window.pageYOffset - offset;
+          window.scrollTo({ top: top, behavior: 'smooth' });
+        }
+      }
+    });
+  });
+
+})();
+</script>
+
+</body>
+</html>
